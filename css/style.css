@@ -1,0 +1,171 @@
+
+/* CSS Customizado para a Clínica    */
+/* (Estilos da Home - index.html)    */
+
+.hero-section {
+    background-image: url('../imgs/medicos.png');
+    background-size: cover;
+    background-position: center;
+    height: 500px; 
+    color: white;
+    display: flex;
+    align-items: center;
+}
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+}
+.footer-dark {
+    background-color: #002349;
+    color: white;
+}
+.footer-dark p {
+    margin-bottom: 0.5rem;
+}
+.bg-light-gray {
+    background-color: #E9ECEF;
+}
+
+.text-primary-dark {
+    color: #1F4073; 
+}
+.card.text-primary-dark p {
+    color: #1F4073;
+}
+
+/* Estilos da Página de Login        */
+
+.login-body {
+    background-image: url('../imgs/medicos.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    backdrop-filter: blur(5px);
+}
+.login-container {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.login-logo {
+    width: 200px; 
+}
+.login-logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-login-row .card-body {
+    padding: 0;
+}
+.login-form-container {
+    padding: 2.5rem;
+}
+.login-logo-container {
+   border-right: 1px solid #E9ECEF;
+}
+.login-container .form-control {
+    background-color: #E9ECEF;
+    border: 1px solid #ced4da;
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+    font-size: 1.1rem !important; 
+}
+
+/* Botão com o azul de texto */
+.btn-primary-dark {
+    background-color: #1F4073;
+    border-color: #1F4073;
+    color: #fff;
+}
+.btn-primary-dark:hover {
+    background-color: #1a365d;
+    border-color: #1a365d;
+    color: #fff;
+}
+
+/* Estilos do Dashboard              */
+
+.sidebar-nav {
+    background-color: #002349;
+    min-height: calc(100vh - 56px); 
+}
+.sidebar-nav .nav-link {
+    color: white;
+    font-weight: 700;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.sidebar-nav-icon {
+    font-size: 8px;
+    margin-right: 12px;
+    vertical-align: middle;
+}
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link.active {
+    background-color: #003366;
+    color: white;
+}
+.main-content {
+    background-color: #E9ECEF;
+    min-height: calc(100vh - 56px);
+}
+.card-list {
+    list-style: none;
+    padding-left: 0;
+}
+.card-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #E9ECEF;
+    font-weight: 800 !important; 
+}
+.card-list li:last-child {
+    border-bottom: none;
+}
+.patient-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* (Navbar links)                    */
+.navbar-light .navbar-nav .nav-link {
+    color: #1F4073 !important; 
+    font-weight: 500; 
+    margin: 0 5px;
+}
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #1a365d !important;
+}
+
+
+/* Alinhamento e Fontes Login        */
+.subtitle-align-fix { 
+    text-indent: -8px; 
+}
+.login-form-container h3 {
+    font-size: 1.75rem !important; 
+    font-weight: 800 !important;
+}
+.login-form-container h4 {
+    font-size: 1.35rem !important; 
+    font-weight: 800 !important;
+    margin-bottom: 1.5rem !important; 
+}
+.login-form-container label {
+    font-size: 1.1rem !important; 
+    font-weight: 800 !important;
+}
+.login-form-container .btn {
+    font-size: 1.15rem !important; 
+    font-weight: 800 !important;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+.login-form-container a {
+    font-size: 1rem !important; 
+    font-weight: 800 !important;
+}
